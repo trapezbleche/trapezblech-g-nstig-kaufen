@@ -82,7 +82,7 @@ Wer **Trapezblech günstig kaufen** möchte, sollte zunächst verschiedene Profi
 
 Eine Übersicht finden Sie hier:
 
-**[Trapezblech günstig kaufen – Profile und Ausführungen vergleichen](https://dachbleche-online.de/trapezbleche-uebersicht)**
+**[Trapezblech günstig kaufen – Profile und Ausführungen vergleichen](https://dachbleche-online.de/dach/trapezbleche/)**
 
 So lässt sich besser einschätzen, welches Profil zum jeweiligen Projekt passt und welche Variante tatsächlich benötigt wird.
 
@@ -364,4 +364,4 @@ Damit lässt sich nicht nur beim Material sparen, sondern auch bei Transport, Mo
 
 Eine Übersicht zu verschiedenen Profilen und Einsatzmöglichkeiten finden Sie hier:
 
-**[Trapezblech günstig kaufen und passende Profile vergleichen](https://dachbleche-online.de/trapezbleche-uebersicht)**
+**[Trapezblech günstig kaufen und passende Profile vergleichen](https://dachbleche-online.de/dach/trapezbleche/)**
